@@ -1,0 +1,1 @@
+((-12.9203\cos(-1\cdot 2\pi t) + 5.8120\sin(-1\cdot 2\pi t)) + (-2.0529\cos(1\cdot 2\pi t) - 3.5033\sin(1\cdot 2\pi t)), (-12.9203\sin(-1\cdot 2\pi t) - 5.8120\cos(-1\cdot 2\pi t)) + (-2.0529\sin(1\cdot 2\pi t) + 3.5033\cos(1\cdot 2\pi t)))
