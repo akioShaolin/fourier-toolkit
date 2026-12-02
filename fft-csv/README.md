@@ -33,6 +33,12 @@ five seconds; look for a bin near the 45-minute recurrence, not a five-second
 cycle. Values printed as bin centers are not physical periods known to that
 precision.
 
+The reported `fs = 1/Δt` is the sampling frequency of the uniform grid
+analyzed by the FFT. If the input was irregular, this is the resampling
+rate, not a claim about the timing of the original acquisition. The DFT
+window spans `N·Δt` by convention; the time from the first to the last
+grid point is `(N−1)·Δt`. Neither measure changes with zero-padding.
+
 A finite observation can spread one component across many bins (spectral
 leakage). Window choices trade a wider main lobe for lower side lobes, which
 can make nearby components harder to separate. The unpadded grid is spaced by
@@ -42,7 +48,9 @@ produce harmonics; variable recurrence intervals can broaden a peak.
 Undersampling can fold fast components down (aliasing), and interpolation or
 arithmetic bin means do not undo it. Nearby peaks or the absence of a sharp
 peak do not prove how many physical loads were operating. The linked article
-uses superposition and musical beats to illustrate the close-tone case.
+uses audio and slow hypothetical cycles to illustrate the close-tone case.
+Their envelope varies at the difference frequency; the ideal spectrum of
+the linear sum still contains only the two input tones.
 
 ## CSV and time
 

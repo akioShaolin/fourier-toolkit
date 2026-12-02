@@ -14,10 +14,15 @@ drawing. It evaluates the resulting Fourier series to trace the shape.
 The tools are separate programs: neither calls or installs the other.
 
 Each directory contains its own script, requirements, examples and tests.
-Start in the directory of the tool you want to use. Both were validated
-with Python 3.13; Matplotlib is needed only for graphical features. At the
-repository root, `fft_csv.py` and `requirements.txt` forward to FFT-CSV for
-older commands and links.
+Both were validated with Python 3.13. In a virtual environment, install
+only the dependencies you need: run `python -m pip install -r requirements.txt`
+from the directory of the tool you want to use, then follow its examples.
+Matplotlib is optional for plotting or animation.
+
+The root-level `fft_csv.py` and `requirements.txt` are compatibility
+entry points for old FFT-CSV commands. They delegate to the implementation
+and dependencies in `fft-csv/`; they are not a second copy or a combined
+installation for both tools.
 
 ## Construção Espectral
 

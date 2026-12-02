@@ -6,6 +6,10 @@ animated epicycles. The original experiment used the minus sign and digits
 2, 0, 4 and 8 from Galeria -2048. This repository ships generic geometry so
 the same process can be reproduced without the original artwork.
 
+[Construção Espectral — Galeria -2048](https://www.galeria-2048.com.br/artigos/construcao-espectral/)
+shows the original motivation and a separate reconstruction that keeps
+the contours independent in the article's footer.
+
 ## Setup and examples
 
 From this tool's directory, using Python 3.13 on Windows (PowerShell):
@@ -97,6 +101,8 @@ The historical equation labels 1, 2, 5, 10, 20, 40, 75 and 120 refer to the
 maximum absolute harmonic index, not to a fixed number of epicycles. At
 `K=120` a sufficiently long array can supply 241 coefficients, including
 order zero. At most 240 of those rotate; exact-zero vectors are not drawn.
+In general, the cutoff selects at most `min(N, 2K + 1)` bins. The number
+of displayed circles and exported equation terms can differ from that count.
 For an even-length array the Nyquist order appears only once, on the negative
 side of NumPy's indexing convention. Magnitude sorting is done only after
 the cutoff; it does not select the strongest terms from the whole FFT.
